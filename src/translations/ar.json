@@ -1,0 +1,47 @@
+{
+  "common": {
+    "name": "بطاقة المنقّي",
+    "description": "تتيح لك بطاقة المنقّي التحكم في منقّي الهواء الذكي.",
+    "not_available": "الكيان غير متاح",
+    "toggle_power": "تشغيل/إيقاف",
+    "preset_mode": "الوضع المسبق"
+  },
+  "state": {
+    "on": "يعمل",
+    "off": "متوقف"
+  },
+  "preset_mode": {
+    "auto": "تلقائي",
+    "silent": "صامت",
+    "sleep_wind": "صامت",
+    "favorite": "المفضل",
+    "fan": "مروحة",
+    "idle": "خامل",
+    "low": "منخفض",
+    "medium": "متوسط",
+    "high": "مرتفع"
+  },
+  "error": {
+    "missing_entity": "تحديد الكيان مطلوب!",
+    "invalid_config": "إعدادات البطاقة غير صالحة!"
+  },
+  "editor": {
+    "entity": "الكيان (مطلوب)",
+    "compact_view": "عرض مضغوط",
+    "compact_view_aria_label_on": "تفعيل العرض المضغوط",
+    "compact_view_aria_label_off": "تعطيل العرض المضغوط",
+    "show_name": "إظهار الاسم",
+    "show_name_aria_label_on": "تفعيل إظهار الاسم",
+    "show_name_aria_label_off": "تعطيل إظهار الاسم",
+    "show_state": "إظهار الحالة",
+    "show_state_aria_label_on": "تفعيل إظهار الحالة",
+    "show_state_aria_label_off": "تعطيل إظهار الحالة",
+    "show_toolbar": "إظهار شريط الأدوات",
+    "show_toolbar_aria_label_on": "تفعيل إظهار شريط الأدوات",
+    "show_toolbar_aria_label_off": "تعطيل إظهار شريط الأدوات",
+    "code_only_note": "ملاحظة: خيارات الإجراءات والإحصاءات متاحة فقط عبر محرر الكود."
+  },
+  "warning": {
+    "actions_array": "تحذير: تمت إعادة تسمية 'actions' إلى 'shortcuts'"
+  }
+}

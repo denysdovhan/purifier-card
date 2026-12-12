@@ -258,6 +258,7 @@ This card supports translations. Please, help to add more translations and impro
 - Español (Spanish)
 - Slovenčina (Slovak)
 - Português (Portuguese)
+- العربية (Arabic)
 - [_Your language?_][add-translation]
 
 ## Supported models
