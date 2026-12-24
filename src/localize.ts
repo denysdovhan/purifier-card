@@ -19,6 +19,7 @@ import * as nl from './translations/nl.json';
 import * as es from './translations/es.json';
 import * as sk from './translations/sk.json';
 import * as pt from './translations/pt.json';
+import * as ar from './translations/ar.json';
 
 type Translations = {
   [key: string]: {
@@ -45,6 +46,7 @@ const languages: Record<string, Translations> = {
   es,
   sk,
   pt,
+  ar,
 };
 
 const DEFAULT_LANG = 'en';
