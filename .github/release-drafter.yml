@@ -85,7 +85,7 @@ categories:
           - dependencies
   - type: version-resolver
     semver-increment: patch
-change-template: '- $TITLE @$AUTHOR (#$NUMBER)'
+change-template: '- $CHANGE_TITLE @$CHANGE_AUTHOR ($CHANGE_REFERENCE)'
 change-title-escapes: '\\<*_&' # You can add # and @ to disable mentions, and add ` to disable code blocks.
 template: |
   ## What's Changed
